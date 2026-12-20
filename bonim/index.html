@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="בונים פעולה">
+<title>בונים פעולה</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#fff;font-family:Arial,Helvetica,sans-serif}
+#app{position:fixed;top:0;left:0;width:100%;height:100%;height:100dvh;border:0;display:block}
+#ld{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#555;font-size:18px}
+</style>
+</head>
+<body>
+<div id="ld">טוען...</div>
+<iframe id="app" title="בונים פעולה" allow="clipboard-read; clipboard-write; fullscreen; camera; microphone; geolocation; web-share" allowfullscreen></iframe>
+<script>
+/* Address of the Apps Script web app (the /exec link). */
+var EXEC = "https://script.google.com/macros/s/AKfycbyCC2-jJGR6bb8AWTc_Fo670jFhLZgKJxG45tiPtzQZi8FRMvDYaH3Iam7haCKFtoNL/exec";
+var f = document.getElementById("app");
+f.onload = function () { document.getElementById("ld").style.display = "none"; };
+/* Pass the personal link parameters (?admin=, ?me=, ?k=, ?g=, ?e= ...) straight through. */
+f.src = EXEC + location.search + location.hash;
+</script>
+</body>
+</html>
